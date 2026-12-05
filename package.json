@@ -1,0 +1,13 @@
+{
+  "name": "vsi-super-admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Super Admin Control Center for ValGrow Search Intelligence (VSI). A thin gateway over VSI's /api/admin/* API.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "check": "node --check server/server.js && node --check app/app.js"
+  }
+}

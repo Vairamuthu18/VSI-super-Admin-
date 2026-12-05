@@ -1,0 +1,43 @@
+/* ValGrow Search Intelligence: shared design tokens (site + app). Design v3 = "Option A refined"
+   (site/design-options/a2.html), approved by the owner on 2026-11-21. Rules: docs/DESIGN-SYSTEM.md (v3). */
+@font-face { font-family: Outfit; font-weight: 500 700; font-display: swap; src: url(fonts/outfit.woff2) format("woff2"); }
+@font-face { font-family: Geist; font-weight: 100 900; font-display: swap; src: url(fonts/geist-var.woff2) format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-weight: 100 900; font-display: swap; src: url(fonts/geist-mono.woff2) format("woff2"); }
+
+:root {
+  /* warm neutrals (one family) */
+  --ink: #1d1b16; --text: #3d3a33; --muted: #77726a; --faint: #a39d92;
+  --line: #ebe7de; --line-2: #dcd6c9;
+  --bg: #ffffff; --soft: #faf8f4; --sand: #f4efe4;
+  /* the brand accent: VG logo gold */
+  --gold: #d9a521; --gold-hover: #c8961a; --gold-deep: #8e6405; --gold-soft: #fff4d6; --on-gold: #1d1b16;
+  /* friendly soft pairs (background + readable ink), used for cards, tags and status */
+  --mint: #e6f5ed; --mint-ink: #157a52;
+  --sky: #e7f0fb; --sky-ink: #1f5fb8;
+  --rose: #fceaed; --rose-ink: #b8324e;
+  --amber: #fff1d6; --amber-ink: #9a6408;
+  /* the one dark surface (Auto-fix card, code, agent band) */
+  --night: #1c1a16; --night-2: #26231d; --night-line: rgba(255,255,255,.1);
+  /* shape: 4px tags, 8px buttons/inputs, 12px cards. No pills except the progress track. */
+  --r-tag: 4px; --r-btn: 8px; --r-card: 12px;
+  --shadow: 0 1px 2px rgba(29,27,22,.06);
+  --font: Outfit, "Segoe UI", system-ui, sans-serif; --body: Geist, "Segoe UI", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, Consolas, monospace; --hand: Caveat, cursive;
+  --ease: cubic-bezier(.32, .72, 0, 1);
+
+  /* legacy names used by older stylesheets, mapped onto v3 */
+  --paper: var(--bg); --canvas: var(--soft); --canvas-2: var(--sand); --surface: var(--bg); --surface-2: var(--soft); --card: var(--bg); --bg-2: var(--soft);
+  --accent: var(--gold); --accent-hover: var(--gold-hover); --accent-ink: var(--on-gold); --gold-text: var(--gold-deep); --gold-hi: var(--gold); --gold-lo: var(--gold-hover);
+  --good: var(--mint-ink); --good-soft: var(--mint); --warn: var(--amber-ink); --warn-soft: var(--amber); --bad: var(--rose-ink); --bad-soft: var(--rose); --info: var(--sky-ink); --info-soft: var(--sky);
+  --r-1: var(--r-tag); --r-2: var(--r-btn); --r-3: var(--r-card); --radius: var(--r-card); --r-sm: var(--r-btn);
+  --band: var(--night); --band-2: var(--night-2);
+  --orange: var(--ink); --orange-d: var(--ink); --orange-soft: var(--soft); --orange-line: var(--line);
+  --tint: rgba(29,27,22,.04); --glow: transparent; --glow-2: transparent; --shine: none; --shadow-1: var(--shadow); --shadow-2: 0 12px 32px -16px rgba(29,27,22,.25);
+}
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--body); color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--font); color: var(--ink); letter-spacing: -.02em; text-wrap: balance; }
+p { text-wrap: pretty; }
+.num, td.num, .tabular { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 2px; }
+::selection { background: var(--gold-soft); color: var(--ink); }
